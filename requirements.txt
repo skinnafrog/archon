@@ -154,7 +154,7 @@ supafunc==0.9.0
 tenacity==9.0.0
 tf-playwright-stealth==1.1.0
 tiktoken==0.8.0
-tokenizers==0.21.0
+tokenizers==0.22.1
 toml==0.10.2
 tornado==6.4.2
 tqdm==4.67.1
